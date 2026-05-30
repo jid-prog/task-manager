@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-page">
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="nav-logo">Task Manager</div>
+        <div class="nav-links">
+            <a href="dashboard.html" class="nav-link active">Dashboard</a>
+            <a href="tasks.html" class="nav-link">Tasks</a>
+            <a href="login.html" class="nav-link">Logout</a>
+            <div class="nav-avatar">U</div>
+        </div>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <div class="dash-layout">
+
+        <!-- WELCOME -->
+        <div class="welcome-section">
+           <h2 class="welcome-title" id="welcomeName">Welcome back!</h2>        
+            <p class="welcome-sub">Here's your task summary for today</p>
+        </div>
+
+        <!-- STAT CARDS -->
+        <div class="stats-grid">
+            <div class="stat-card">
+                <span class="stat-label">Total Tasks</span>
+               <span class="stat-num total" id="totalCount">0</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-label">Completed</span>
+              <span class="stat-num completed" id="completedCount">0</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-label">Pending</span>
+               <span class="stat-num pending-num" id="pendingCount">0</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-label">In Progress</span>
+           <span class="stat-num inprogress" id="inprogressCount">0</span>
+            </div>
+        </div>
+
+        <!-- PROGRESS BAR -->
+        <div class="progress-card">
+            <div class="progress-header">
+    <span class="progress-label">Overall Completion</span>
+    <span class="progress-pct" id="progressPct">0%</span>
+</div>
+<div class="progress-bar">
+    <div class="progress-fill" id="progressFill" style="width: 0%"></div>
+</div>
+        </div>
+
+        <!-- RECENT TASKS -->
+      <div class="section-box">
+    <div class="section-header">
+        <h3>Recent Tasks</h3>
+        <a href="tasks.html" class="view-all">View all →</a>
+    </div>
+    <div class="empty-state" id="emptyState">
+        <div class="empty-icon">📋</div>
+        <h3>No tasks yet</h3>
+        <p>You haven't added any tasks yet. Head over to the Tasks page to get started.</p>
+        <a href="tasks.html" class="add-btn">+ Add your first task</a>
+    </div>
+    <table class="task-table" id="recentTable" style="display:none">
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>Title</th>
+                <th>Description</th>
+                <th>Priority</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody id="recentBody">
+        </tbody>
+    </table>
+</div>
+    </div>
+<script src="dashboard.js"></script>
+</body>
+</html>

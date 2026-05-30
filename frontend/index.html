@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager - Register</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-page">
+
+    <!-- MAIN LAYOUT — card on right -->
+    <div class="auth-layout right">
+        <div class="auth-card">
+            <h1 class="auth-title">Create Account</h1>
+            <p class="auth-subtitle">Join us and start managing your tasks</p>
+
+            <div class="field">
+                <label>Full Name</label>
+                <input type="text" id="regName" placeholder="Juan Dela Cruz" />
+            </div>
+            <div class="field">
+                <label>Email Address</label>
+                <input type="email" id="regEmail" placeholder="example@taskmanager.com" />
+            </div>
+            <div class="field">
+                <label>Password</label>
+                <input type="password" id="regPassword" placeholder="••••••••" />
+            </div>
+            <div class="field">
+                <label>Confirm Password</label>
+                <input type="password" id="regConfirm" placeholder="••••••••" />
+            </div>
+
+          <button class="auth-btn" onclick="register()">REGISTER</button>
+            <div class="auth-links">
+                <span>Already have an account?</span>
+                <a href="login.html">Sign In</a>
+            </div>
+        </div>
+    </div>
+<script src="register.js"></script>
+</body>
+</html>
